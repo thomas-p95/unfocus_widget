@@ -4,12 +4,13 @@ publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 version: 1.0.0+1
 
 environment:
-  sdk: ^3.11.4
+  sdk: ^3.14.4
 
 dependencies:
   cupertino_icons: ^1.0.8
   flutter:
     sdk: flutter
+  material_ui: ^1.14.0
   unfocus_widget:
     path: ../
 

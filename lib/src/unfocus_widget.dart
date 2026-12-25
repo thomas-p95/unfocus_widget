@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
 ///@template unfocus_widget
 ///
@@ -8,10 +8,7 @@ import 'package:flutter/material.dart';
 /// @endtemplate
 class UnFocusWidget extends StatelessWidget {
   ///@macro unfocus_widget
-  const UnFocusWidget({
-    required this.child,
-    super.key,
-  });
+  const UnFocusWidget({required this.child, super.key});
 
   /// The child widget to unfocus when touching outside.
   final Widget child;
@@ -21,10 +18,7 @@ class UnFocusWidget extends StatelessWidget {
       onTap: () {
         primaryFocus?.unfocus();
       },
-      child: ColoredBox(
-        color: Colors.transparent,
-        child: child,
-      ),
+      child: ColoredBox(color: const Color(0x00000000), child: child),
     );
   }
 }

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:unfocus_widget/unfocus_widget.dart';
 
 void main() {
@@ -12,7 +12,7 @@ void main() {
 /// @endtemplate
 class MyApp extends StatelessWidget {
   ///@macro my_app
-  const MyApp({super.key});
+  const new({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -34,7 +34,7 @@ class MyApp extends StatelessWidget {
 /// @endtemplate
 class UnfocusExample extends StatelessWidget {
   ///@macro unfocus_example
-  const UnfocusExample({super.key});
+  const new({super.key});
 
   @override
   Widget build(BuildContext context) {
