@@ -1,3 +1,10 @@
+## 0.1.3+6
+
+ - **REFACTOR**: migrate to Flutter 3.50.4. ([d2163d4c](https://github.com/thomas-p95/unfocus_widget/commit/d2163d4c6673ef5a16b25dc7043442cd38a2cbd0))
+
+    Import widgets.dart instead of the deprecated material.dart; the example uses material_ui.
+
+
 ## 0.1.2+5
 
  - **DOCS**(changelog): sanitize 0.1.2+2–0.1.2+4 entries. ([adcde473](https://github.com/thomas-p95/unfocus_widget/commit/adcde47328e4a480e3d1920f559dfc417d57c27f))
